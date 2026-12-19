@@ -128,6 +128,8 @@ credentials are environment variable names, and that it pins this SDK's contract
 Every plugin depends on `shipvoice-sdk` alone, on its contract line (for example
 `>=0.1.0,<0.2`), and exactly on its vendor's own library. None imports ShipVoice.
 
+To add a plugin or change one, read [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## The contract version
 
 The SDK carries `CONTRACT_VERSION`, now `0.1`. ShipVoice refuses at boot a plugin built on
